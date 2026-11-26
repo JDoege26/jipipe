@@ -387,6 +387,11 @@ See the LICENSE file provided with this code for the full license.
                 <artifactId>jipipe-plugin-ij-ocr</artifactId>
                 <version>${project.version}</version>
             </dependency>
+            <dependency>
+                <groupId>org.hkijena</groupId>
+                <artifactId>jipipe-plugin-3d-bio-rendering</artifactId>
+                <version>${project.version}</version>
+            </dependency>
         </dependencies>
     </dependencyManagement>
 
@@ -492,6 +497,7 @@ See the LICENSE file provided with this code for the full license.
         <module>plugins/jipipe-plugin-imp</module>
         <module>plugins/jipipe-plugin-opencv</module>
         <module>plugins/jipipe-plugin-ij-ocr</module>
+        <module>plugins/jipipe-plugin-3d-bio-rendering</module>
     </modules>
 
     <build>
